@@ -1,0 +1,13 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.as{
+    width: 100%;
+    align-items: center;
+    height: auto;
+    display: block;
+    color: aquamarine;
+    background-color: gray;
+}
